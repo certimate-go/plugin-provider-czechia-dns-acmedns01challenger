@@ -1,0 +1,6 @@
+{
+  "plugin.czechia-dns.name": "Czechia",
+  "plugin.czechia-dns.description": "通过 Czechia 完成 ACME DNS-01 验证。",
+  "plugin.czechia-dns.access.token": "令牌",
+  "plugin.czechia-dns.config.httpTimeout": "HTTP 超时"
+}

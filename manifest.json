@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "czechia-dns",
+  "access_provider_type": "czechia-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "czechia-dns.exe",
+  "icon": "icon.svg",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.czechia-dns.name",
+  "description": "ACME DNS-01 via Czechia."
+}

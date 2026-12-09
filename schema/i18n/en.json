@@ -1,0 +1,6 @@
+{
+  "plugin.czechia-dns.name": "Czechia",
+  "plugin.czechia-dns.description": "ACME DNS-01 via Czechia.",
+  "plugin.czechia-dns.access.token": "Authorization token",
+  "plugin.czechia-dns.config.httpTimeout": "API request timeout in seconds"
+}
